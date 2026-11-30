@@ -85,6 +85,7 @@
   <section class="card board-card" aria-labelledby="board-h">
     <span class="tape" aria-hidden="true"></span>
     <h2 id="board-h">The board</h2>
+    <p class="hint">The 15 complaints already pinned are <strong>sample complaints</strong> on a made-up Block C, here so the desk is never empty. File your own and it joins this same board.</p>
     <div class="chips" role="group" aria-label="Filter by status">
       <button type="button" class="chip active" data-filter="all">All</button>
       <button type="button" class="chip" data-filter="new">New</button>
@@ -96,6 +97,45 @@
   </section>
 
 </main>
+
+<section class="roles" aria-labelledby="roles-h">
+  <h2 id="roles-h">One board, two sides</h2>
+  <div class="roles-grid">
+    <article class="note role">
+      <span class="pin" aria-hidden="true"></span>
+      <h3>The student's phone</h3>
+      <p>This is the side a student in Block C holds. Write the problem the way you would say it — Hindi, English, mixed — and the slip comes back on the same screen: which trade got it, how urgent it is, and the exact words that decided. After that, the board is the receipt: new, given out, being fixed, done, in front of everyone.</p>
+    </article>
+    <article class="note role">
+      <span class="pin" aria-hidden="true"></span>
+      <h3>The warden's desk</h3>
+      <p>This is the same board, worked as a desk. Urgent slips sit on top, every slip names its tradesperson — Ramesh the plumber, Suraj the electrician — and carries one button: Give to Suraj, Start work, Mark done. A complaint is always one tap from its next step, not a line sinking in a paper register.</p>
+    </article>
+  </div>
+  <p class="judge-path"><strong>Judging it? No account, nothing to install.</strong> Tap “Pankha awaz karta hai” in the form and read the routed slip — that is the phone side. Then find the same slip on the board and press its button to move it along — that is the desk side. Both in under a minute.</p>
+</section>
+
+<section class="gallery" aria-labelledby="gallery-h">
+  <h2 id="gallery-h">Both sides, as they look</h2>
+  <div class="gallery-grid">
+    <figure>
+      <img src="gallery/tenant-form.jpg" alt="Phone view of the complaint form with a routed slip: Electrician, normal priority, words matched 'pankha'" loading="lazy">
+      <figcaption><strong>The phone side files in plain words.</strong> One tap on a sample — or your own words — and the routed slip names the trade, the priority and the matched words on the same screen. No account, no form-filling English.</figcaption>
+    </figure>
+    <figure>
+      <img src="gallery/tenant-board.jpg" alt="Phone view of the board with the newly filed complaint pinned and outlined in amber" loading="lazy">
+      <figcaption><strong>The phone side can watch it move.</strong> The same slip sits on the board — new, given out, being fixed, done — until the work is finished in front of everyone. Nothing disappears into a register.</figcaption>
+    </figure>
+    <figure>
+      <img src="gallery/officer-board.jpg" alt="The board as the warden's desk: sample complaints sorted urgent first, each slip carrying its next-step button" loading="lazy">
+      <figcaption><strong>The desk side works the same board.</strong> Urgent first, and every slip carries its next step as one button — give it out, start the work, mark it done. The samples are labelled samples, right on the board.</figcaption>
+    </figure>
+    <figure>
+      <img src="gallery/block-detail.jpg" alt="The 3D Block C with a place picked and its complaints listed beside the block" loading="lazy">
+      <figcaption><strong>One data file drives both sides and the block.</strong> Tap a room in the 3D block and the desk sees what is pinned there. Amber means a complaint is open; red means urgent.</figcaption>
+    </figure>
+  </div>
+</section>
 
 <section class="below">
   <div class="how">
@@ -119,6 +159,20 @@
         <tbody></tbody>
       </table>
     </div>
+  </div>
+</section>
+
+<section class="limits" aria-labelledby="limits-h">
+  <div class="card">
+    <span class="tape" aria-hidden="true"></span>
+    <h2 id="limits-h">Honest limits</h2>
+    <ul>
+      <li><strong>Block C is made up.</strong> Its 4 floors and 40 rooms are a model, and the 15 complaints already pinned are sample data shipped with this demo — the board says so on its own surface, and the names on the slips are invented.</li>
+      <li><strong>The routing is word-matching, not AI.</strong> It runs on keyword lists in your browser — no model, no server, no account. Words it does not know go to the warden desk for a person to read, and every slip shows the words that matched, so a wrong route can be spotted and argued with.</li>
+      <li><strong>Nothing leaves this browser.</strong> Complaints you file and every status change live only in this browser's storage. The reset button in the footer wipes them.</li>
+      <li><strong>The desk buttons move pins, not people.</strong> In a real hostel, “Give to Suraj” would have to reach Suraj. Here it moves the slip in front of everyone — a working demo of the desk, not a message sent to anyone.</li>
+      <li><strong>The bench is 15 hand-written complaints.</strong> HostelFixBench-15, above, tests the router's word lists against the trade and priority a warden would expect. It is not a test of real students or real hostels.</li>
+    </ul>
   </div>
 </section>
 
